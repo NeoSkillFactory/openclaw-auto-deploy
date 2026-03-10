@@ -1,0 +1,17 @@
+{
+  "name": "openclaw-auto-deploy",
+  "version": "1.0.0",
+  "description": "Automatically deploys OpenClaw to servers with one-click setup, handling dependencies and security configuration.",
+  "main": "scripts/deploy.sh",
+  "scripts": {
+    "deploy": "bash scripts/deploy.sh",
+    "validate": "bash scripts/validate.sh",
+    "configure": "bash scripts/configure.sh",
+    "rollback": "bash scripts/rollback.sh",
+    "test": "bash scripts/test.sh"
+  },
+  "keywords": ["openclaw", "deploy", "automation", "server", "ssh"],
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

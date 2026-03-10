@@ -1,0 +1,44 @@
+{
+  "development": {
+    "tls_enabled": false,
+    "rate_limit_rpm": 1000,
+    "session_timeout_minutes": 480,
+    "log_level": "debug",
+    "cors_origins": "*",
+    "auth_required": false,
+    "firewall_enabled": false,
+    "max_connections": 100,
+    "ip_whitelist": [],
+    "enable_debug_endpoints": true,
+    "cookie_secure": false,
+    "hsts_enabled": false
+  },
+  "staging": {
+    "tls_enabled": true,
+    "rate_limit_rpm": 300,
+    "session_timeout_minutes": 120,
+    "log_level": "info",
+    "cors_origins": "https://*.staging.example.com",
+    "auth_required": true,
+    "firewall_enabled": true,
+    "max_connections": 500,
+    "ip_whitelist": [],
+    "enable_debug_endpoints": false,
+    "cookie_secure": true,
+    "hsts_enabled": true
+  },
+  "production": {
+    "tls_enabled": true,
+    "rate_limit_rpm": 100,
+    "session_timeout_minutes": 30,
+    "log_level": "warn",
+    "cors_origins": "https://app.example.com",
+    "auth_required": true,
+    "firewall_enabled": true,
+    "max_connections": 1000,
+    "ip_whitelist": [],
+    "enable_debug_endpoints": false,
+    "cookie_secure": true,
+    "hsts_enabled": true
+  }
+}

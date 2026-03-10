@@ -1,0 +1,13 @@
+{
+  "name": "openclaw-auto-deploy",
+  "version": "1.0.0",
+  "description": "Automatically deploys OpenClaw to servers with one-click setup, handling dependencies and security configuration.",
+  "author": "NeoSkillFactory",
+  "license": "MIT",
+  "keywords": ["openclaw", "deploy", "automation", "server", "ssh"],
+  "category": "devops",
+  "entry": "scripts/deploy.sh",
+  "requires": {
+    "bins": ["bash", "ssh", "jq", "curl"]
+  }
+}
